@@ -1,5 +1,9 @@
-# 題目四、化工工程案例：混合槽濃度 工程問題：水槽中污染物濃度如何隨時間變化？
-## First-Order Differential Equations in Chemical Engineering
+### 工程數學 期中報告
+資工系1A 11424114 陳玟臻
+
+## 題目四、化工工程案例：混合槽濃度
+## 工程問題：水槽中污染物濃度如何隨時間變化？
+### First-Order Differential Equations in Chemical Engineering
 ---
 
 ### 1. Problem Statement
