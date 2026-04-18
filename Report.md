@@ -22,24 +22,19 @@ Where:
 
 #### Step 1: Rewrite in Standard Form
 將方程式整理為標準的一階線性微分方程式，把含有 $y$ 的項移到左邊：
-
 $$\frac{dy}{dt} + \frac{Q}{V}y = Q C_{in}$$
 
 #### Step 2: Find the Integrating Factor (I.F.)
-
 $$I.F. = e^{\int \frac{Q}{V} dt} = e^{\frac{Q}{V}t}$$
 
 #### Step 3: Multiply and Integrate
 將 Integrating Factor 乘上原式的每一項：
-
 $$e^{\frac{Q}{V}t} \frac{dy}{dt} + e^{\frac{Q}{V}t} \frac{Q}{V} y = Q C_{in} e^{\frac{Q}{V}t}$$
 
 利用連鎖律逆推，左側即為乘積的微分：
-
 $$\frac{d}{dt} \left( y \cdot e^{\frac{Q}{V}t} \right) = Q C_{in} e^{\frac{Q}{V}t}$$
 
 兩邊同時對時間 $t$ 積分：
-
 $$\int \frac{d}{dt} \left( y \cdot e^{\frac{Q}{V}t} \right) dt = \int Q C_{in} e^{\frac{Q}{V}t} dt$$
 
 $$y \cdot e^{\frac{Q}{V}t} = C_{in} V e^{\frac{Q}{V}t} + K$$
@@ -48,14 +43,12 @@ $$y \cdot e^{\frac{Q}{V}t} = C_{in} V e^{\frac{Q}{V}t} + K$$
 
 #### Step 4: Solve for $y(t)$
 將等號兩邊同除以 $e^{\frac{Q}{V}t}$ 即可得到 $y(t)$：
-
 $$y(t) = C_{in}V + K e^{-\frac{Q}{V}t}$$
 
 ---
 
 ### 4. Final Solution
 水槽內的污染物總量隨時間變化的函數為：
-
 $$y(t) = C_{in}V + K e^{-\frac{Q}{V}t}$$
 
 ### 5. 工程意義 (Engineering Significance)
@@ -78,7 +71,3 @@ $$y(t) = C_{in}V + K e^{-\frac{Q}{V}t}$$
 2. **藥物動力學 (Pharmacokinetics)**：模擬藥物在人體血液中的代謝與濃度變化。
 3. **化學反應槽 (Chemical Reactors)**：控制反應物在連續攪拌槽中的穩定濃度。
 
----
-
-
-下面我們將透過「經典工程案例」進行系統性整理，按照 **問題 → 建模 → 方程 → 行為分析** 的步驟，深入探討二階 ODE 的實務應用：
